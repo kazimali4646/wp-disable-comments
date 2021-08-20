@@ -21,6 +21,7 @@ A small WordPress plugin that turns off comments site-wide, or only on the post 
 
 - WordPress 5.6+
 - PHP 7.4+
+- Tested up to: WordPress 5.8
 
 ## Changelog
 

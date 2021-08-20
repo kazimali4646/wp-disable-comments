@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Disable Comments
  * Description:       Turn off comments site-wide, or per post type, with one settings page.
- * Version:           1.2.0
+ * Version:           1.2.1
  * Requires at least: 5.6
  * Requires PHP:      7.4
  * Author:            Kazim Ali
