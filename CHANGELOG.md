@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5 - 2022-09-20
+
+- Hide the Discussion settings page when disabled everywhere
+
 ## 1.2.4 - 2022-06-07
 
 - Tested with WordPress 6.0
