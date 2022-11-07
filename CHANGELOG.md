@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.7 - 2022-11-07
+
+- Sanitize post type list against registered public types
+
 ## 1.2.6 - 2022-11-06
 
 - Tested with WordPress 6.1
